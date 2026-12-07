@@ -1,0 +1,18 @@
+Cohere Transcribe 2 and Cohere Transcribe 2 Nano, int8 ONNX conversion
+
+The files in the releases of this repository are derived from these models:
+
+- CohereLabs/cohere-transcribe-2.0
+  https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+  commit 48365bd792a8542f8a833ee468c261106a9dc80d
+- CohereLabs/cohere-transcribe-2.0-nano
+  https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
+  commit 5c711e69110b7a9759876fe2e1ad4d831ab7bdc8
+
+The source models are licensed under the Apache License 2.0.
+
+The files are modified: scripts/cohere_transcribe_export in
+https://github.com/kishanhitk/suniye at commit
+094cf0a6860ea4d2063cb662daaea4735c9209a4 converted the models to ONNX and
+quantized their weights to int8. The README of this repository lists each
+change.
